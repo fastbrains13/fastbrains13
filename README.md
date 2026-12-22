@@ -12,7 +12,10 @@
   <img src="https://www.gitskins.com/api/section/projects?username=fastbrains13&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F48747803%3Fv%3D4" alt="fastbrains13 projects visual" />
 </p>
 
-1. [VK-Posting-Avito](https://github.com/fastbrains13/VK-Posting-Avito)
+1. [telegram-web-proxy](https://github.com/fastbrains13/telegram-web-proxy)
+2. [MTProto-with-fake-tls](https://github.com/fastbrains13/MTProto-with-fake-tls)
+3. [wordstat-yandex-collector](https://github.com/fastbrains13/wordstat-yandex-collector)
+4. [VK-Posting-Avito](https://github.com/fastbrains13/VK-Posting-Avito)
 </details>
 
 <details>
