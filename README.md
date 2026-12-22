@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=fastbrains13&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F48747803%3Fv%3D4" alt="fastbrains13 hero visual" />
+  <img src="https://raw.githubusercontent.com/fastbrains13/fastbrains13/main/avatar.png" width="160" alt="Аватар fastbrains13" />
 </p>
 
 <p align="center"><sub>Разработка различных сервисов и сайтов любой сложности</sub></p>
@@ -9,7 +9,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=fastbrains13&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F48747803%3Fv%3D4" alt="fastbrains13 projects visual" />
+  <img src="https://www.gitskins.com/api/section/projects?username=fastbrains13&theme=neon&avatar=https%3A%2F%2Fraw.githubusercontent.com%2Ffastbrains13%2Ffastbrains13%2Fmain%2Favatar.png" alt="Лучшие проекты fastbrains13" />
 </p>
 
 1. [telegram-web-proxy](https://github.com/fastbrains13/telegram-web-proxy)
@@ -28,7 +28,7 @@
 ### 📊 В цифрах
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=fastbrains13&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F48747803%3Fv%3D4" alt="fastbrains13 stats visual" />
+  <img src="https://www.gitskins.com/api/section/stats?username=fastbrains13&theme=neon&avatar=https%3A%2F%2Fraw.githubusercontent.com%2Ffastbrains13%2Ffastbrains13%2Fmain%2Favatar.png" alt="Статистика fastbrains13" />
 </p>
 
 <details>
