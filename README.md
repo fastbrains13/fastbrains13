@@ -1,23 +1,32 @@
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=fastbrains13&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F48747803%3Fv%3D4" alt="fastbrains13 hero visual" />
+</p>
+
 <p align="center"><sub>Разработка различных сервисов и сайтов любой сложности</sub></p>
 
 <details open>
 <summary><b>📌 Лучшие проекты</b></summary>
+<br/>
 
-- [VK-Posting-Avito](https://github.com/fastbrains13/VK-Posting-Avito)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=fastbrains13&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F48747803%3Fv%3D4" alt="fastbrains13 projects visual" />
+</p>
 
+1. [VK-Posting-Avito](https://github.com/fastbrains13/VK-Posting-Avito)
 </details>
 
 <details>
 <summary><b>🧰 Технологический стек</b></summary>
 
-<p>Проекты разрабатываются с использованием современных технологий и инструментов.</p>
+Проекты разрабатываются с использованием современных технологий и инструментов.
 
 </details>
 
 ### 📊 В цифрах
 
-- **16** публичных репозиториев
-- **3** подписчика
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=fastbrains13&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F48747803%3Fv%3D4" alt="fastbrains13 stats visual" />
+</p>
 
 <details>
 <summary><b>🟩 Активность</b></summary>
